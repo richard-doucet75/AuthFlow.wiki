@@ -23,7 +23,7 @@ AuthFlow is a .NET library designed to make authentication and authorization sea
 To install AuthFlow, run the following command in your project directory:
 
 ```shell
-dotnet add package AuthFlow
+dotnet add package AsyncAuthFlowCore
 ```
 
 ### Basic Setup
